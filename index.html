@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>FLASH DESIGNS | Premium Digital Profile</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ background:#080808;color:#fff;
+ font-family:'Poppins',sans-serif;
+ min-height:100vh;padding:25px 15px;
+}
+.container{
+ max-width:430px;margin:auto;
+ background:linear-gradient(160deg,#171717,#050505 65%);
+ border:1px solid #777;border-radius:25px;
+ overflow:hidden;position:relative;
+ box-shadow:0 0 35px #000;
+}
+.wave{
+ position:absolute;top:0;left:0;width:100%;
+ height:190px;opacity:.45;pointer-events:none;
+}
+.content{position:relative;z-index:1;padding:28px 22px}
+.brand{text-align:center;font-size:12px;letter-spacing:5px;color:#d8b45d;font-weight:600}
+.brand span{display:block;font-size:9px;letter-spacing:3px;color:#aaa;margin-top:5px}
+.profile{text-align:center;margin-top:25px}
+.photo-frame{
+ width:145px;height:145px;border-radius:50%;
+ padding:5px;margin:auto;border:2px solid #d6ad55;
+ box-shadow:0 0 20px #b68a3c66;background:#111;
+}
+.photo-frame img{
+ width:100%;height:100%;border-radius:50%;
+ object-fit:cover;border:3px solid #222;
+}
+.name{font-family:'Playfair Display',serif;font-size:29px;margin-top:18px;color:#f4d58b}
+.verified{color:#d6ad55;font-size:13px;margin-top:5px}
+.role{font-size:11px;color:#aaa;letter-spacing:2px;margin-top:7px}
+.about{color:#c6c6c6;font-size:12px;line-height:1.8;text-align:center;margin:18px 3px}
+.section-title{color:#d6ad55;font-size:11px;letter-spacing:2px;margin:24px 0 12px}
+.socials{display:grid;gap:10px}
+.social{
+ display:flex;align-items:center;gap:14px;
+ border:1px solid #494949;border-radius:12px;
+ padding:12px 15px;color:#eee;text-decoration:none;
+ background:#ffffff08;transition:.2s;
+}
+.social:hover{border-color:#d6ad55;background:#d6ad5510}
+.social i{font-size:19px;width:25px;text-align:center}
+.social span{font-size:12px}
+.phone{color:#55c98a}
+.whatsapp{color:#25d366}
+.facebook{color:#1877f2}
+.instagram{color:#e879a5}
+.tiktok{color:#fff}
+.youtube{color:#ff3434}
+.location{color:#e7b84e}
+.actions{display:grid;gap:11px;margin-top:25px}
+.action{
+ display:block;text-align:center;padding:13px;
+ border-radius:12px;text-decoration:none;
+ font-size:12px;font-weight:600;
+}
+.save{background:linear-gradient(120deg,#f4d58b,#b98a35);color:#111;border:0}
+.share{border:1px solid #c5a04c;color:#e5c477;background:transparent;cursor:pointer;width:100%}
+.footer{text-align:center;border-top:1px solid #393939;padding:18px 5px 5px;margin-top:28px;color:#aaa;font-size:10px;letter-spacing:2px}
+.footer strong{color:#d6ad55}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<svg class="wave" viewBox="0 0 430 190" preserveAspectRatio="none">
+ <path d="M0 55 Q100 130 215 65 T430 65" fill="none" stroke="#ddd" stroke-width="1.5"/>
+ <path d="M0 75 Q100 150 215 85 T430 85" fill="none" stroke="#999" stroke-width="1"/>
+ <path d="M0 95 Q100 170 215 105 T430 105" fill="none" stroke="#ddd" stroke-width="1"/>
+</svg>
+
+<div class="content">
+<div class="brand">
+FLASH DESIGNS
+<span>SMART IDEAS. LASTING MEMORIES.</span>
+</div>
+
+<div class="profile">
+ <div class="photo-frame">
+  <img id="photo" src="https://i.pravatar.cc/400?img=12" alt="Profile Photo">
+ </div>
+ <h1 class="name" id="name"></h1>
+ <div class="verified"><i class="fa-solid fa-circle-check"></i> Digital Profile</div>
+ <div class="role" id="role"></div>
+</div>
+
+<p class="about" id="about"></p>
+
+<div class="section-title">CONTACT & SOCIAL MEDIA</div>
+<div class="socials">
+ <a class="social" id="phone"><i class="fa-solid fa-phone phone"></i><span id="phoneText">Phone</span></a>
+ <a class="social" id="whatsapp"><i class="fa-brands fa-whatsapp whatsapp"></i><span>WhatsApp</span></a>
+ <a class="social" id="facebook"><i class="fa-brands fa-facebook facebook"></i><span>Facebook</span></a>
+ <a class="social" id="instagram"><i class="fa-brands fa-instagram instagram"></i><span>Instagram</span></a>
+ <a class="social" id="tiktok"><i class="fa-brands fa-tiktok tiktok"></i><span>TikTok</span></a>
+ <a class="social" id="youtube"><i class="fa-brands fa-youtube youtube"></i><span>YouTube</span></a>
+ <a class="social" id="location" target="_blank"><i class="fa-solid fa-location-dot location"></i><span id="locationText"></span></a>
+</div>
+
+<div class="actions">
+ <a class="action save" href="#" id="save">
+  <i class="fa-solid fa-address-card"></i> SAVE CONTACT
+ </a>
+ <button class="action share" id="share">
+  <i class="fa-solid fa-share-nodes"></i> SHARE PROFILE
+ </button>
+</div>
+
+<div class="footer">POWERED BY <strong>FLASH DESIGNS</strong></div>
+</div>
+</div>
+
+<script>
+// ======================================
+// CLIENT DETAILS - EDIT THIS SECTION
+// ======================================
+
+const client = {
+ name: "Client Name",
+ role: "PERSONAL PROFILE",
+ photo: "https://i.pravatar.cc/400?img=12",
+ about: "Welcome to my digital profile. Connect with me through my social media and contact details.",
+
+ phone: "0770000000",
+ whatsapp: "94770000000",
+
+ facebook: "",
+ instagram: "",
+ tiktok: "",
+ youtube: "",
+
+ location: "Kandy, Sri Lanka"
+};
+
+// ======================================
+// PROFILE DISPLAY
+// ======================================
+
+document.title = client.name + " | FLASH DESIGNS";
+
+document.getElementById("name").textContent = client.name;
+document.getElementById("role").textContent = client.role;
+document.getElementById("about").textContent = client.about;
+document.getElementById("photo").src = client.photo;
+document.getElementById("phoneText").textContent = client.phone;
+document.getElementById("locationText").textContent = client.location;
+
+function setLink(id, url) {
+ const element = document.getElementById(id);
+ if(url && url.trim() !== "") {
+  element.href = url;
+  element.target = "_blank";
+ } else {
+  element.style.display = "none";
+ }
+}
+
+setLink("phone", "tel:" + client.phone);
+setLink("whatsapp", client.whatsapp ? "https://wa.me/" + client.whatsapp : "");
+setLink("facebook", client.facebook);
+setLink("instagram", client.instagram);
+setLink("tiktok", client.tiktok);
+setLink("youtube", client.youtube);
+setLink("location", "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(client.location));
+
+// ======================================
+// SAVE CONTACT
+// ======================================
+
+function escapeVCard(value) {
+ return String(value || "").replace(/\\/g,"\\\\").replace(/\n/g,"\\n").replace(/,/g,"\\,").replace(/;/g,"\\;");
+}
+
+document.getElementById("save").addEventListener("click", function(e) {
+ e.preventDefault();
+
+ const vcard = [
+  "BEGIN:VCARD",
+  "VERSION:3.0",
+  "FN:" + escapeVCard(client.name),
+  "TEL:" + escapeVCard(client.phone),
+  "ADR:;;" + escapeVCard(client.location) + ";;;;",
+  "END:VCARD"
+ ].join("\r\n");
+
+ const blob = new Blob([vcard], {type:"text/vcard;charset=utf-8"});
+ const url = URL.createObjectURL(blob);
+ const a = document.createElement("a");
+ a.href = url;
+ a.download = client.name.replace(/\s+/g,"-") + ".vcf";
+ a.click();
+ setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+
+// ======================================
+// SHARE PROFILE
+// ======================================
+
+document.getElementById("share").addEventListener("click", async function() {
+ try {
+  if(navigator.share) {
+   await navigator.share({
+    title: client.name + " | FLASH DESIGNS",
+    url: location.href
+   });
+  } else {
+   await navigator.clipboard.writeText(location.href);
+   alert("Profile link copied!");
+  }
+ } catch(e) {}
+});
+</script>
+</body>
+</html>
